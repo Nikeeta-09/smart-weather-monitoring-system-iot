@@ -127,6 +127,4 @@ This project strengthened practical skills in:
 
 ## Authors
 
-Avinash D  
 Nikeeta Kumari  
-Sreeshma Erulam Rajan
